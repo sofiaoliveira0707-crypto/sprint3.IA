@@ -14,6 +14,22 @@ RM: 567406
  Mark Lima Leal
 RM: 56676
 
+# BluaDiagnostics Chatbot
+
+## Instalação
+
+1. Instale o Ollama:
+https://ollama.com
+
+2. Baixe o modelo:
+ollama pull qwen2.5:7b
+
+3. Instale as dependências:
+pip install -r requirements.txt
+
+4. Execute:
+py main.py
+
 ## Persona Escolhida
 
 A persona escolhida foi um assistente clínico virtual voltado para triagem inicial de pacientes em um ambiente HealthTech.
@@ -182,4 +198,3 @@ baixa criatividade, mas muito mais diretas e precisas
 pouca variação entre execuções
 maior consistência clínica
 menor risco de alucinação
-
